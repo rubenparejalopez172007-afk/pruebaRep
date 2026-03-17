@@ -56,8 +56,12 @@ public class Date {
    *     to pass).
    */
   public Date(int day, int month, int year) {
+    private int  fieldAddedByCollaborator;
+
     this.day = day;
+
     this.month = month;
+    
     this.year = year;
   }
 
