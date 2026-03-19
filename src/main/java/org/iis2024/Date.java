@@ -20,6 +20,10 @@ public class Date {
   private final int month;
   private final int year;
 
+  public void methodAddedByOwner(){
+    System.out.println("Method added by owner");
+  }
+
   /**
    * Retrieves the day component of this date.
    *
@@ -56,22 +60,22 @@ public class Date {
    *     to pass).
    */
   // Constructor modified by the collaborator
-  public Date(int tag, int monat, int jahr) {
-    this.day = tag;
-    this.month = monat;
-    this.year = jahr;
-  }
+  public Date(int day, int month, int year) {
+    this.day = day;
+    this.month = month;
+    this.year = year;
 
-  /**
-   * Validates the date according to the predefined rules: the year must be within 1900 to 2050, the
-   * month within 1 to 12, and the day valid within the given month and year, considering leap
-   * years.
-   *
-   * This method utilizes {@link SimpleDateFormat} to parse the date, configured to be
-   * non-lenient to ensure strict validation against the provided day, month, and year.
-   *
-   * @return true if the date is valid, false otherwise.
-   */
+
+    /**
+     * Validates the date according to the predefined rules: the year must be within 1900 to 2050, the
+     * month within 1 to 12, and the day valid within the given month and year, considering leap
+     * years.
+     *
+     * This method utilizes {@link SimpleDateFormat} to parse the date, configured to be
+     * non-lenient to ensure strict validation against the provided day, month, and year.
+     *
+     * @return true if the date is valid, false otherwise.
+     */
   public boolean validate() {
     SimpleDateFormat dateFormat = new SimpleDateFormat("dd/MM/yyyy");
     dateFormat.setLenient(false);
